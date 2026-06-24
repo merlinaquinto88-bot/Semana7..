@@ -1,0 +1,20 @@
+1:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulación de residuos en una zona comunitaria"
+}
+{
+  "tipo": "Seguridad",
+  "descripcion": "Poste de energía en riesgo de caída"
+}
+
+{
+  "tipo": "Movilidad",
+  "descripcion": "Hueco de gran tamaño en una vía principal"
+}
